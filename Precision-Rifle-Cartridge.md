@@ -15,17 +15,17 @@
 - https://www.youtube.com/watch?v=akqAQfQrMtk
 
 *** 
-## 
-![image](http://i.ytimg.com/vi/gsiZKRKnkb0/sddefault.jpg)
-- 
+## .308 Win vs 6.5 Creedmoor: Has the Creedmoor Made the .308 Obsolete?
+![image](http://i.ytimg.com/vi/44EkXIubbjQ/sddefault.jpg)
+- https://www.youtube.com/watch?v=44EkXIubbjQ
 
 *** 
-## 
-![image](http://i.ytimg.com/vi/gsiZKRKnkb0/sddefault.jpg)
-- 
+## Rise and Fall of The 6.5 Creedmoor 
+![image](http://i.ytimg.com/vi/0abvCcTOGuw/sddefault.jpg)
+- https://www.youtube.com/watch?v=0abvCcTOGuw
 
 
 *** 
-## 
-![image](http://i.ytimg.com/vi/gsiZKRKnkb0/sddefault.jpg)
-- 
+## 6.5 CREEDMOOR VS 308 WINCHESTER- WE SHOOT HAMS!
+![image](http://i.ytimg.com/vi/PiBy79UYQ2o/sddefault.jpg)
+- https://www.youtube.com/watch?v=PiBy79UYQ2o
