@@ -1,9 +1,15 @@
 
 
 *** 
-## 
+## Tall Target Test - Critical Step For Long Range Accuracy
 ![image](http://i.ytimg.com/vi/gsiZKRKnkb0/sddefault.jpg)
 - https://www.youtube.com/watch?v=gsiZKRKnkb0
+
+*** 
+## Does Rifle Cant Matter? If So, How Much? The Definitive Answer
+![image](http://i.ytimg.com/vi/DyN7SSv8/sddefault.jpg)
+- https://www.youtube.com/watch?v=la-DyN7SSv8
+
 
 ## The Most Accurate Cartridge And No One Is Using It
 ![image](http://i.ytimg.com/vi/TXrZwekYePI/sddefault.jpg)
