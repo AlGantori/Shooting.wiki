@@ -27,3 +27,13 @@ Because copper is significantly less dense than lead, the bullet must be much lo
 2.  **Ensure Stability:** The long profile requires a specific (usually faster) barrel twist rate to properly stabilize the bullet in flight.
 
 For this reason, when developing a load, it is always recommended to physically measure a bullet from your specific lot with a set of calipers to get the most accurate data for your ballistic calculations.
+
+
+## Bullet Diameter
+
+The bullet diameter for the Norma EcoStrike 165gr, whether in a .300 Win Mag or any other standard .30 caliber cartridge, is:
+
+**$0.308 \text{ inches}$** (or $7.82 \text{ mm}$)
+
+This is the standard diameter for all modern ".30 caliber" American cartridges, including the .300 Win Mag, .30-06 Springfield, .308 Winchester, and .300 PRC.
+
