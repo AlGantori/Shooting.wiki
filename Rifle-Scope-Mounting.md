@@ -6,7 +6,7 @@
 
 - https://www.youtube.com/watch?v=5jLsDTbOJfc
 
-![image](http://i.ytimg.com/vi/ox5meajtbE/sddefault.jpg)
+![image](http://i.ytimg.com/vi/-ox5meajtbE/sddefault.jpg)
 
 - https://www.youtube.com/watch?v=-ox5meajtbE
 
