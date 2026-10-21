@@ -1,5 +1,5 @@
 
-![image](http://i.ytimg.com/vi/6nG-Ej-fTwo /sddefault.jpg)
+![image](http://i.ytimg.com/vi/6nG-Ej-fTwo/sddefault.jpg)
 
 - https://www.youtube.com/watch?v=6nG-Ej-fTwo
 
