@@ -33,3 +33,12 @@
 
 - https://www.youtube.com/watch?v=SF4p0InKBic
 
+## Make sure the Scope body is level NOT the reticle
+
+![image](http://i.ytimg.com/vi/VqaQPo2uLjI/sddefault.jpg)
+- https://www.youtube.com/watch?v=VqaQPo2uLjI
+
+## The Myths
+![image](http://i.ytimg.com/vi/yDBmS5P08j0/sddefault.jpg)
+- https://www.youtube.com/watch?v=yDBmS5P08j0
+
