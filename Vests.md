@@ -12,3 +12,14 @@
 <img alt="image" src="https://github.com/user-attachments/assets/af5c98ae-61ab-426a-bf9a-5fc7154e3c93" />
 
 
+# Option 3
+- https://www.amazon.com/Marmot-Tactical-Detachable-Subcompact-Standard/dp/B07JFQPZXR
+
+<img alt="image" src="https://github.com/user-attachments/assets/f45869fb-538c-4513-b5f0-ad6b2e980ec2" />
+
+# Option 4
+- https://www.amazon.com/PAIWPHLI-Adjustable-Weighted-Weight-bearing-Compartments/dp/B0G1YKLB3D
+
+<img alt="image" src="https://github.com/user-attachments/assets/d820df57-fe16-48b2-a931-42d5f1f650cf" />
+<img alt="image" src="https://github.com/user-attachments/assets/15ff0958-da97-432e-a689-6cacee256e59" />
+
