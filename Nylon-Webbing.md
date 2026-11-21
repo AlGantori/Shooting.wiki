@@ -1,7 +1,6 @@
 
 - https://www.amazon.com/dp/B09QJ4QZ5Z
-
-<img alt="image" src="https://github.com/user-attachments/assets/45ca3be2-36f0-4954-a0fc-6b44b5c31df0" />
+<img alt="image" src="https://github.com/user-attachments/assets/0c1ef616-3665-4db3-92b7-321abb355587" />
 
 
 - https://www.amazon.com/dp/B09QJ4T22W
