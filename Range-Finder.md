@@ -2,7 +2,7 @@
 
 - https://www.marsupialgear.com/products/kilo4k-laser-range-finder?variant=47817568551196&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=22265996546&gclid=EAIaIQobChMIqM6n1u2YmAMVadDCBB0mSBPHEAQYAiABEgK7pvD_BwE
 
-<img width="1335" height="1062" alt="image" src="https://github.com/user-attachments/assets/2d7f0bbe-ac86-4096-b203-f0e1849fa3d6" />
+<img alt="image" src="https://github.com/user-attachments/assets/2d7f0bbe-ac86-4096-b203-f0e1849fa3d6" />
 
 
 - https://www.basspro.com/p/vortex-razor-hd-4000-rangefinder?hvarAID=shopping_googleproductextensions&ds_e=GOOGLE&ds_c=BPS%7CShopping%7CPMax%7CHunting%7CP2%7CNAud%7CGoogle%7CNMT&gclsrc=aw.ds&gad_source=1&gad_campaignid=19856022628&gclid=EAIaIQobChMIqM6n1u2YmAMVadDCBB0mSBPHEAQYBCABEgIeffD_BwE
