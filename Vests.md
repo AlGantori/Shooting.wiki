@@ -35,3 +35,10 @@
 - https://www.511tactical.com/vtac-lbe-tactical-vest.html?sku=888579885613&country=us&utm_source=google&utm_medium=cpc&utm_campaign=G_Shopping_Weight-Vests_PMax&gad_source=1&gad_campaignid=17686392633&gclid=EAIaIQobChMIuPSayJSamAMV8iCtBh0emhk2EAQYASABEgIccPD_BwE
 
 <img alt="image" src="https://github.com/user-attachments/assets/b7bd4da6-1a4c-44f9-ac17-a10f981155a9" />
+
+- https://www.amazon.com/BARSKA-BI12330-Loaded-Tactical-Platforms/dp/B00M5ETQZO
+<img alt="image" src="https://github.com/user-attachments/assets/ec1f9756-ef7d-429e-a7e7-5b4afbe2132c" />
+
+- https://www.amazon.com/dp/B00BMAV7QS
+<img alt="image" src="https://github.com/user-attachments/assets/25844522-3b11-4a01-a0fd-3b38097421f0" />
+
