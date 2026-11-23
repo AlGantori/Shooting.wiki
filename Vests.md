@@ -42,3 +42,7 @@
 - https://www.amazon.com/dp/B00BMAV7QS
 <img alt="image" src="https://github.com/user-attachments/assets/25844522-3b11-4a01-a0fd-3b38097421f0" />
 
+# VIDEOS
+
+- https://www.youtube.com/watch?v=UelVtuBqpk4
+![image](http://i.ytimg.com/vi/UelVtuBqpk4/sddefault.jpg)
