@@ -24,4 +24,4 @@
 
 - https://www.amazon.com/DNT-Optics-H315R-Rangefinder-Calculator/dp/B0G1MGKX53
 
-<img width="1524" height="1245" alt="image" src="https://github.com/user-attachments/assets/ae37f5c5-f56e-48b1-b30c-1c8a37ddb8d4" />
+<img alt="image" src="https://github.com/user-attachments/assets/ae37f5c5-f56e-48b1-b30c-1c8a37ddb8d4" />
