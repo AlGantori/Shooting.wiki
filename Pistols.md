@@ -41,6 +41,11 @@
 - https://www.youtube.com/watch?v=ddMsvB8wnlI
 ![image](http://i.ytimg.com/vi/ddMsvB8wnlI/sddefault.jpg)
 
+## One Hand
+
+- https://www.youtube.com/watch?v=yjjLE7Tnavk
+![image](http://i.ytimg.com/vi/yjjLE7Tnavk/sddefault.jpg)
+
 
 ## While Moving
 - https://www.youtube.com/watch?v=ETPJ7GnNwd0
