@@ -25,4 +25,14 @@
 - https://www.youtube.com/watch?v=olVf16r6YRI
 ![image](http://i.ytimg.com/vi/olVf16r6YRI/sddefault.jpg)
 
+## The Grip
+
+- https://www.youtube.com/watch?v=lhxaln6gzA0
+![image](http://i.ytimg.com/vi/lhxaln6gzA0/sddefault.jpg)
+
+- https://www.youtube.com/watch?v=0J3WWeCca40
+![image](http://i.ytimg.com/vi/0J3WWeCca40/sddefault.jpg)
+
+- https://www.youtube.com/watch?v=Lr60W3F1-PQ
+![image](http://i.ytimg.com/vi/Lr60W3F1-PQ/sddefault.jpg)
 
