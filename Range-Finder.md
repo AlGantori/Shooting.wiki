@@ -21,3 +21,7 @@
 - https://www.amazon.com/Binocular-Waterproof-Fog-Proof-Stabilization-SOZ6WP10/dp/B0C5MKWHGQ
 
 <img alt="image" src="https://github.com/user-attachments/assets/003c7b4a-28ba-4555-be60-9e71b7f1369e" />
+
+- https://www.amazon.com/DNT-Optics-H315R-Rangefinder-Calculator/dp/B0G1MGKX53
+
+<img width="1524" height="1245" alt="image" src="https://github.com/user-attachments/assets/ae37f5c5-f56e-48b1-b30c-1c8a37ddb8d4" />
