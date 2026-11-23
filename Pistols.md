@@ -38,8 +38,9 @@
 
 ## Both Eyes Open
 
-- https://www.youtube.com/watch?v=dIBW-fMqakw
-![image](http://i.ytimg.com/vi/dIBW-fMqakw/sddefault.jpg)
+- https://www.youtube.com/watch?v=ddMsvB8wnlI
+![image](http://i.ytimg.com/vi/ddMsvB8wnlI/sddefault.jpg)
+
 
 ## While Moving
 - https://www.youtube.com/watch?v=ETPJ7GnNwd0
